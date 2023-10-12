@@ -69,7 +69,7 @@ sbt assembly
 
 ||value|
 |----|----|
-|Runtime|`Java 8`|
+|Runtime|`Java 17`|
 |Handler|See `Handler` section.|
 |Role|See `Role` section.|
 |Timeout|`5 min.`|
