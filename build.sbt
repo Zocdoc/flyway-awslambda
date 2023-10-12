@@ -2,7 +2,7 @@
 lazy val flywayAwsLambda = (project in file(".")).settings(
   organization := "crossroad0201.aws",
   name := "flyway-awslambda",
-  version := "0.3.4",
+  version := "0.3.5",
   scalaVersion := "2.12.0",
 
   assemblyJarName := s"${name.value}-${version.value}.jar",
@@ -23,6 +23,8 @@ lazy val flywayAwsLambda = (project in file(".")).settings(
     "io.spray" %%  "spray-json" % "1.3.2",
 
     // Test
-    "org.scalatest" %% "scalatest" % "3.0.0" % Test
+    "org.scalatest" %% "scalatest" % "3.0.0" % Test,
+
+    "javax.xml.bind" % "jaxb-api" % "2.3.0"
   )
 )
