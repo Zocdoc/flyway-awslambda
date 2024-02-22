@@ -2,7 +2,7 @@
 lazy val flywayAwsLambda = (project in file(".")).settings(
   organization := "crossroad0201.aws",
   name := "flyway-awslambda",
-  version := "0.3.5",
+  version := "0.3.6",
   scalaVersion := "2.12.0",
 
   assemblyJarName := s"${name.value}-${version.value}.jar",
@@ -11,8 +11,8 @@ lazy val flywayAwsLambda = (project in file(".")).settings(
   libraryDependencies ++= Seq(
     // Flyway
     "org.flywaydb" % "flyway-core" % "4.0.3",
-    "mysql" % "mysql-connector-java" % "6.0.5", // Flyway supports only Ver.6 higher.
-    "org.postgresql" % "postgresql" % "42.2.6", 
+    "mysql" % "mysql-connector-java" % "8.0.33",
+    "org.postgresql" % "postgresql" % "42.2.6",
 
     // AWS
     "com.amazonaws" % "aws-lambda-java-core" % "1.1.0",
